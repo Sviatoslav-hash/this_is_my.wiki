@@ -2,7 +2,7 @@ this is the installation page of github-essentials.
 # Getting started
 Here's how to get started. For alternative methods go [[here|Installation#alternative-methods]]
 # Contribute
-For contributions see the [[Contributing]] guide
+For contributions see the [[Home]] guide
 # Alternative methods 
 Here is a list of alternative installation methods.
 1. Install using [git clone](http://git-scm.com/docs/git-clone).
